@@ -147,7 +147,7 @@ The system uses a shared secret key, which is assigned by the business platform.
 - **Interface Name**: Monitor Call
 - **Purpose**: Monitors an ongoing call on the specified agent.
 - **Method**: `GET`
-- **Request URL**: `{url}/api/v1/call/hangup` *(Note: as per the original document; possibly a typo for `/api/v1/call/monitor`)*
+- **Request URL**: `{url}/api/v1/call/spy`
 
 **Input Parameters:**
 
