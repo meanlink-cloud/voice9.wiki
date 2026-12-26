@@ -1,6 +1,6 @@
 
 
-# API Documentation V1.0
+# API Documentation V1.1
 
 ## 1. General Specifications
 
